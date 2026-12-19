@@ -1,9 +1,5 @@
 # Citizen Assist AI — Semáforos Sustentáveis
 
-**Projeto independente da Global Solution — Soluções em Energias Renováveis e Sustentáveis (1CC).** Não é o site DriveSync e não depende dele.
-
-**Integrantes:** [Nome completo — RM] / [Nome completo — RM]
-
 ## Público e problema
 Público: equipes municipais responsáveis por infraestrutura semafórica e cidadãos interessados em sustentabilidade urbana. Problema: compreender consumo elétrico de conjuntos semafóricos, sensores e controle, comparando rede elétrica, geração solar e eficiência dos equipamentos.
 
